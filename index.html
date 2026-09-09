@@ -268,6 +268,39 @@
             z-index: 1;
         }
 
+        /* Project live-site link */
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            color: var(--accent-dark);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            padding: 0.55rem 1.1rem;
+            border-radius: 10px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(167, 139, 250, 0.06) 100%);
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+        }
+
+        .project-title-link {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .project-title-link:hover {
+            color: var(--accent-dark);
+        }
+
         /* Achievement badge */
         .achievement-badge {
             display: inline-block;
@@ -659,7 +692,7 @@
         <!-- Education Section -->
         <section id="education" class="fade-in-up fade-in-up-4 mb-20">
             <h2 class="section-title text-3xl font-bold text-var(--primary) mb-12">Education</h2>
-            
+
             <div class="space-y-6">
                 <!-- B.Tech -->
                 <div class="glass-effect card-hover p-8 rounded-16px">
@@ -703,7 +736,7 @@
         <!-- Projects Section -->
         <section id="projects" class="fade-in-up fade-in-up-5 mb-20">
             <h2 class="section-title text-3xl font-bold text-var(--primary) mb-12">Featured Projects</h2>
-            
+
             <!-- UPRAALL Project -->
             <div class="project-card glass-effect-dark">
                 <div class="project-card-content">
@@ -760,7 +793,9 @@
                 <div class="project-card-content">
                     <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                         <div>
-                            <h3 class="text-2xl font-bold text-var(--primary) mb-2">Nebula-NB</h3>
+                            <h3 class="text-2xl font-bold text-var(--primary) mb-2">
+                                <a href="https://nebula-vcs.com/" target="_blank" rel="noopener noreferrer" class="project-title-link">Nebula-NB</a>
+                            </h3>
                             <p class="text-var(--accent) font-semibold">CLI Version Control System</p>
                         </div>
                         <span class="achievement-badge">PyPI Published</span>
@@ -796,6 +831,15 @@
                         <span class="skill-tag">PostgreSQL</span>
                         <span class="skill-tag">CLI</span>
                         <span class="skill-tag">Version Control</span>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://nebula-vcs.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 010 5.656l-3 3a4 4 0 01-5.656-5.656l1.5-1.5"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10.172 13.828a4 4 0 010-5.656l3-3a4 4 0 015.656 5.656l-1.5 1.5"/>
+                            </svg>
+                            Visit nebula-vcs.com
+                        </a>
                     </div>
                 </div>
             </div>
@@ -850,7 +894,7 @@
         <!-- Skills Section -->
         <section id="skills" class="fade-in-up fade-in-up-6 mb-20">
             <h2 class="section-title text-3xl font-bold text-var(--primary) mb-12">Technical Expertise</h2>
-            
+
             <div class="grid md:grid-cols-2 gap-8 mb-8">
                 <!-- Programming Languages -->
                 <div class="glass-effect card-hover p-8 rounded-16px">
@@ -1002,7 +1046,7 @@
         <!-- Footer -->
         <footer class="text-center text-var(--text-light) py-12 border-t border-purple-100">
             <p class="mb-2">© 2026 Apoorv Verma. All rights reserved.</p>
-            <p class="text-sm">📍 Vellore, Tamil Nadu | <a href="https://github.com/Apoorv-Verma21" target="_blank" class="text-var(--accent) hover:underline">GitHub</a> • <a href="https://www.linkedin.com/in/apoorv-verma-40a847322" target="_blank" class="text-var(--accent) hover:underline">LinkedIn</a></p>
+            <p class="text-sm">📍 Vellore, Tamil Nadu | <a href="https://github.com/Apoorv-Verma21" target="_blank" class="text-var(--accent) hover:underline">GitHub</a> • <a href="https://www.linkedin.com/in/apoorv-verma-40a847322" target="_blank" class="text-var(--accent) hover:underline">LinkedIn</a> • <a href="https://nebula-vcs.com/" target="_blank" class="text-var(--accent) hover:underline">Nebula VCS</a></p>
         </footer>
     </div>
 
